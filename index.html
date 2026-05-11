@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover Yekaterinburg</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="banner" id="banner">
+<h2 id="popupTitle">🎉 Happy Birthday, Tatyana Nikolaevna!</h2>
+<p id="popupText">We wish you happiness, inspiration and unforgettable moments!</p>
+<button onclick="closeBanner()" id="popupBtn">Close</button>
+</div>
+
+
+<header>
+<div class="logo" id="logo">Visit Yekaterinburg</div>
+
+<nav>
+<a href="index.html" id="nav1">Home</a>
+<a href="city.html" id="nav2">City</a>
+<a href="history.html" id="nav3">History</a>
+<a href="travel.html" id="nav4">Travel</a>
+
+<button class="lang-btn" onclick="toggleLanguage()">Русский</button>
+</nav>
+</header>
+
+<section class="hero">
+<div class="overlay">
+<h1 id="heroTitle">Discover Yekaterinburg</h1>
+</div>
+</section>
+
+<div class="container">
+
+<div class="block">
+<p id="intro">
+Yekaterinburg is where modern city energy meets history, culture and unforgettable travel experiences.
+</p>
+</div>
+
+<div class="cards">
+
+<div class="card feature-card">
+<div class="card-image city">CITY LIGHTS</div>
+<div class="card-content">
+<h3 id="c1">Modern City</h3>
+<p id="c1t">Glass skyscrapers, stylish cafés and nonstop city vibes.</p>
+</div>
+</div>
+
+<div class="card feature-card">
+<div class="card-image history">HISTORY</div>
+<div class="card-content">
+<h3 id="c2">History & Culture</h3>
+<p id="c2t">Museums, theatres and powerful historical atmosphere.</p>
+</div>
+</div>
+
+<div class="card feature-card">
+<div class="card-image travel">EUROPE & ASIA</div>
+<div class="card-content">
+<h3 id="c3">Travel Experience</h3>
+<p id="c3t">Explore one of the most exciting destinations in Russia.</p>
+</div>
+</div>
+
+</div>
+
+
+<!-- WHY VISIT SECTION -->
+<div class="block">
+
+<h2 class="section-title" id="whyTitle">Why Visit Yekaterinburg?</h2>
+
+<div class="cards">
+
+<div class="card feature-card">
+<div class="card-content">
+<h3>🌆 <span id="w1">Modern Architecture</span></h3>
+<p><span id="w1t">Skyscrapers, futuristic business centers and stylish urban spaces create the atmosphere of a fast-growing modern city.</span></p>
+</div>
+</div>
+
+<div class="card feature-card">
+<div class="card-content">
+<h3>🎭 <span id="w2">Rich Culture</span></h3>
+<p><span id="w2t">Theatres, museums, street art and music festivals make Yekaterinburg one of the cultural capitals of the Urals.</span></p>
+</div>
+</div>
+
+<div class="card feature-card">
+<div class="card-content">
+<h3>🌍 <span id="w3">Europe & Asia</span></h3>
+<p><span id="w3t">One of the few places in the world where tourists can stand between two continents at the same time.</span></p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- FACTS SECTION -->
+<div class="block">
+
+<h2 class="section-title" id="factsTitle">Interesting Facts</h2>
+
+<div class="cards">
+
+<div class="card feature-card">
+<div class="card-content">
+<h3>🏙 <span id="f1">Population</span></h3>
+<p><span id="f1t">More than 1.5 million people live in Yekaterinburg, making it one of the largest cities in Russia.</span></p>
+</div>
+</div>
+
+<div class="card feature-card">
+<div class="card-content">
+<h3>🏔 <span id="f2">Capital of the Urals</span></h3>
+<p><span id="f2t">The city is often called the unofficial capital of the Ural region because of its economy, culture and influence.</span></p>
+</div>
+</div>
+
+<div class="card feature-card">
+<div class="card-content">
+<h3>🌃 <span id="f3">Vysotsky Tower</span></h3>
+<p><span id="f3t">The famous Vysotsky skyscraper offers one of the best panoramic views in the entire city.</span></p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer id="footer">
+Website created by Andrey Smirnov for a school project
+</footer>
+
+<script>
+const EN={
+logo:'Visit Yekaterinburg',nav1:'Home',nav2:'City',nav3:'History',nav4:'Travel',
+heroTitle:'Discover Yekaterinburg',
+intro:'Yekaterinburg is where modern city energy meets history, culture and unforgettable travel experiences.',
+c1:'Modern City',c1t:'Glass skyscrapers, stylish cafés and nonstop city vibes.',
+c2:'History & Culture',c2t:'Museums, theatres and powerful historical atmosphere.',
+c3:'Travel Experience',c3t:'Explore one of the most exciting destinations in Russia.',
+footer:'Website created by Andrey Smirnov for a school project',
+popupTitle:'🎉 Happy Birthday, Tatyana Nikolaevna!',
+popupText:'We wish you happiness, inspiration and unforgettable moments!',
+popupBtn:'Close',
+whyTitle:'Why Visit Yekaterinburg?',
+factsTitle:'Interesting Facts',
+w1:'Modern Architecture',
+w1t:'Skyscrapers, futuristic business centers and stylish urban spaces create the atmosphere of a fast-growing modern city.',
+w2:'Rich Culture',
+w2t:'Theatres, museums, street art and music festivals make Yekaterinburg one of the cultural capitals of the Urals.',
+w3:'Europe & Asia',
+w3t:'One of the few places in the world where tourists can stand between two continents at the same time.',
+f1:'Population',
+f1t:'More than 1.5 million people live in Yekaterinburg, making it one of the largest cities in Russia.',
+f2:'Capital of the Urals',
+f2t:'The city is often called the unofficial capital of the Ural region because of its economy, culture and influence.',
+f3:'Vysotsky Tower',
+f3t:'The famous Vysotsky skyscraper offers one of the best panoramic views in the entire city.'
+};
+const RU={
+logo:'Посетите Екатеринбург',nav1:'Главная',nav2:'Город',nav3:'История',nav4:'Путешествие',
+heroTitle:'Откройте Екатеринбург',
+intro:'Екатеринбург — место, где современная энергия города встречается с историей, культурой и незабываемыми путешествиями.',
+c1:'Современный город',c1t:'Стеклянные небоскрёбы, стильные кафе и яркая атмосфера.',
+c2:'История и культура',c2t:'Музеи, театры и мощная историческая атмосфера.',
+c3:'Путешествие',c3t:'Откройте один из самых интересных городов России.',
+footer:'Сайт создан Андреем Смирновым для школьного проекта',
+popupTitle:'🎉 С Днём рождения, Татьяна Николаевна!',
+popupText:'Желаем счастья, вдохновения и незабываемых моментов!',
+popupBtn:'Закрыть',
+whyTitle:'Почему стоит посетить Екатеринбург?',
+factsTitle:'Интересные факты',
+w1:'Современная архитектура',
+w1t:'Небоскрёбы, футуристичные бизнес-центры и стильные городские пространства создают атмосферу современного мегаполиса.',
+w2:'Богатая культура',
+w2t:'Театры, музеи, уличное искусство и фестивали делают Екатеринбург культурным центром Урала.',
+w3:'Европа и Азия',
+w3t:'Одно из немногих мест в мире, где можно стоять между двумя континентами одновременно.',
+f1:'Население',
+f1t:'В Екатеринбурге живёт более 1,5 миллиона человек — это один из крупнейших городов России.',
+f2:'Столица Урала',
+f2t:'Город часто называют неофициальной столицей Уральского региона благодаря его культуре и экономике.',
+f3:'Башня Высоцкий',
+f3t:'Из знаменитого небоскрёба «Высоцкий» открывается один из лучших панорамных видов на город.'
+};
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

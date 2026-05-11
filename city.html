@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern City</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header>
+<div class="logo" id="logo">Visit Yekaterinburg</div>
+
+<nav>
+<a href="index.html" id="nav1">Home</a>
+<a href="city.html" id="nav2">City</a>
+<a href="history.html" id="nav3">History</a>
+<a href="travel.html" id="nav4">Travel</a>
+
+<button class="lang-btn" onclick="toggleLanguage()">Русский</button>
+</nav>
+</header>
+
+<section class="hero">
+<div class="overlay">
+<h1 id="heroTitle">Modern City</h1>
+</div>
+</section>
+
+<div class="container">
+
+<div class="block">
+<h2 id="title">A City Full of Energy</h2>
+
+<p id="text1">
+If you love modern megacities, glowing streets and rooftop views, Yekaterinburg is the perfect place for you.
+The city combines futuristic architecture with cozy cafés, shopping centers and creative spaces.
+</p>
+
+<p id="text2">
+Every evening feels cinematic here. Bright lights, music, restaurants and active nightlife create an atmosphere that tourists remember for a long time.
+</p>
+
+<p id="text3">
+Whether you want stylish photos, relaxing walks or the feeling of a fast modern city — Yekaterinburg delivers unforgettable emotions.
+</p>
+
+<div class="small-image">CITY</div>
+</div>
+
+</div>
+
+<footer id="footer">
+Website created by Andrey Smirnov for a school project
+</footer>
+
+<script>
+const EN={
+logo:'Visit Yekaterinburg',nav1:'Home',nav2:'City',nav3:'History',nav4:'Travel',
+heroTitle:'Modern City',
+title:'A City Full of Energy',
+text1:'If you love modern megacities, glowing streets and rooftop views, Yekaterinburg is the perfect place for you. The city combines futuristic architecture with cozy cafés, shopping centers and creative spaces.',
+text2:'Every evening feels cinematic here. Bright lights, music, restaurants and active nightlife create an atmosphere that tourists remember for a long time.',
+text3:'Whether you want stylish photos, relaxing walks or the feeling of a fast modern city — Yekaterinburg delivers unforgettable emotions.',
+footer:'Website created by Andrey Smirnov for a school project'
+};
+const RU={
+logo:'Посетите Екатеринбург',nav1:'Главная',nav2:'Город',nav3:'История',nav4:'Путешествие',
+heroTitle:'Современный город',
+title:'Город, полный энергии',
+text1:'Если вам нравятся современные мегаполисы, яркие улицы и панорамные виды — Екатеринбург станет идеальным местом. Город сочетает футуристичную архитектуру, уютные кафе и креативные пространства.',
+text2:'Каждый вечер здесь ощущается как сцена из фильма. Огни, музыка, рестораны и ночная жизнь создают незабываемую атмосферу.',
+text3:'Хотите красивые фотографии, прогулки или ощущение энергии большого города? Екатеринбург подарит яркие эмоции.',
+footer:'Сайт создан Андреем Смирновым для школьного проекта'
+};
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
